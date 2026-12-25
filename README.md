@@ -1,2 +1,2 @@
-# HalalChooran
-Halal Awareness Website
+# Halal Awareness
+Open index.html locally or upload all files to static hosting. No dependencies or backend. The latest master mockup is split into local artwork sections to preserve visual fidelity. Navigation is live HTML; artwork text is embedded in images and scales on mobile rather than reflowing. Notes are editable HTML and intentionally added for accuracy. Certification marks are illustrative, not authenticated; replace with verified official artwork before publication. Product images are not evidence of certification. No search, category filters, Resources or GauVeg branding. Browser visual testing has not been performed.
